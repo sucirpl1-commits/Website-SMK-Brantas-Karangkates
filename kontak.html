@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Hubungi SMK Brantas Karangkates melalui formulir, alamat, dan peta lokasi di Sumberpucung, Malang.">
+  <title>Kontak | SMK Brantas Karangkates</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="img/logo.png" alt="Logo SMK Brantas Karangkates" width="46" height="46">
+        <span><strong>SMK Brantas Karangkates</strong><small>Siap Kerja, Berkarakter, Berprestasi</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false"
+        aria-controls="site-nav">&#9776;</button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="jurusan.html">Jurusan</a></li>
+          <li><a href="kontak.html" class="aktif" aria-current="page">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-title"><span class="blob b1"></span>
+    <div class="container">
+      <h1 data-split>Kontak Kami</h1>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="layout">
+
+      <div>
+        <section>
+          <h2>Formulir Kontak</h2>
+          <div id="pesan-form" class="notif" role="status" aria-live="polite"></div>
+          <form id="form-kontak" action="#" method="post" novalidate>
+            <fieldset>
+              <legend>Data Pengirim</legend>
+              <div class="baris">
+                <div>
+                  <label for="nama">Nama Lengkap</label>
+                  <input type="text" id="nama" name="nama" placeholder="Nama Anda" required>
+                </div>
+                <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+                <div>
+                  <label for="telp">No. Telepon</label>
+                  <input type="tel" id="telp" name="telp" placeholder="08xxxxxxxxxx">
+                </div>
+                <div>
+                  <label for="tgl">Tanggal Lahir</label>
+                  <input type="date" id="tgl" name="tgl">
+                </div>
+                <div>
+                  <label for="umur">Usia</label>
+                  <input type="number" id="umur" name="umur" min="5" max="100">
+                </div>
+                <div>
+                  <label for="status">Anda adalah</label>
+                  <select id="status" name="status">
+                    <option value="">-- Pilih --</option>
+                    <option>Calon siswa</option>
+                    <option>Orang tua / wali</option>
+                    <option>Alumni</option>
+                    <option>Mitra industri</option>
+                    <option>Lainnya</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Pesan</legend>
+              <p>Jurusan yang diminati:</p>
+              <div class="pilihan">
+                <label><input type="radio" name="jurusan" value="teknik-ketenagalistrikan" required> Teknik
+                  Ketenagalistrikan</label>
+                <label><input type="radio" name="jurusan" value="teknik-mesin"> Teknik Mesin</label>
+                <label><input type="radio" name="jurusan" value="teknik-otomotif"> Teknik Otomotif</label>
+                <label><input type="radio" name="jurusan" value="dkv"> DKV (Desain Komunikasi Visual)</label>
+                <label><input type="radio" name="jurusan" value="pplg"> PPLG (Pengembangan Perangkat Lunak dan Gim)
+                </label>
+                <label><input type="radio" name="jurusan" value="busana"> Busana</label>
+                <label><input type="radio" name="jurusan" value="kuliner"> Kuliner</label>
+              </div>
+              <label for="pesan">Isi pesan</label>
+              <textarea data-lenis-prevent id="pesan" name="pesan" rows="5"
+                placeholder="Tulis pesan Anda..."></textarea>
+              <span id="hitung">0 karakter</span>
+              <div class="pilihan" style="margin-top:.6rem">
+                <label><input type="checkbox" name="setuju" required> Data yang saya isi sudah benar</label>
+              </div>
+            </fieldset>
+
+            <button class="btn" type="submit">Kirim Pesan</button>
+            <button class="btn" type="reset" style="background:#dfe6ef">Reset</button>
+          </form>
+        </section>
+
+        <section class="peta">
+          <h2>Peta Lokasi</h2>
+          <iframe
+            src="https://maps.google.com/maps?q=SMK%20Brantas%20Karangkates%2C%20Sumberpucung%2C%20Malang&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            title="Peta lokasi SMK Brantas Karangkates" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </section>
+      </div>
+
+      <aside>
+        <div class="kotak">
+          <h3>Alamat</h3>
+          <address>
+            <strong>SMK Brantas Karangkates</strong><br>
+            Jl. Lolaras No. 14, Karangkates<br>
+            Kec. Sumberpucung, Kab. Malang<br>
+            Jawa Timur
+          </address>
+          <h3>Info Kontak</h3>
+          <ul>
+            <li>Telepon: <code>(0341) 385876</code></li>
+            <li>BKK: <code>082139255609 (P. Bambang)</code></li>
+          </ul>
+          <h3>Jam Layanan</h3>
+          <p>Senin &ndash; Sabtu, 07.00 &ndash; 15.00 WIB<br></p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid tiga">
+        <section>
+          <h3>SMK Brantas Karangkates</h3>
+          <address>Jl. Lolaras No. 14, Karangkates,<br>Sumberpucung, Kabupaten Malang,<br>Jawa Timur</address>
+        </section>
+        <section>
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="jurusan.html">Jurusan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Tentang Website</h3>
+          <p>Proyek akhir praktikum HTML, Kelas X PPLG &mdash; Pemrograman Web.</p>
+        </section>
+      </div>
+      <small>&copy; <span id="tahun">2026</span> SMK Brantas Karangkates. Dibuat untuk keperluan pembelajaran.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

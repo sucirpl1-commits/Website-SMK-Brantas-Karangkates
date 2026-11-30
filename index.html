@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Website resmi profil SMK Brantas Karangkates, Sumberpucung, Kabupaten Malang. Informasi profil, jurusan, dan kontak sekolah.">
+  <title>Beranda | SMK Brantas Karangkates</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="img/logo.png" alt="Logo SMK Brantas Karangkates" width="46" height="46">
+        <span><strong>SMK Brantas Karangkates</strong><small>Disipin, terpercaya, berkarakter dan cepat
+            kerja.</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false"
+        aria-controls="site-nav">&#9776;</button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" class="aktif" aria-current="page">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="jurusan.html">Jurusan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="hero" aria-labelledby="judul-hero"
+    data-fotos="img/profil-sekolah.png,img/profil-sekolah2.png,img/profil-sekolah3.png,img/profil-sekolah4.png">
+
+    <!-- lapisan foto yang terungkap oleh kursor -->
+    <svg class="hero-reveal" aria-hidden="true" width="100%" height="100%">
+      <defs>
+        <mask id="mask-kursor" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+          <g id="stamp-grup"></g>
+        </mask>
+      </defs>
+      <image id="foto-hero" href="img/profil-sekolah.png" x="0" y="0" width="100%" height="100%"
+        preserveAspectRatio="xMidYMid slice" mask="url(#mask-kursor)" />
+    </svg>
+    <div class="hero-overlay"></div>
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+
+    <div class="container hero-isi">
+      <p class="kicker">Sumberpucung &middot; Kabupaten Malang</p>
+      <h1 id="judul-hero" data-split>Selamat Datang di SMK Brantas Karangkates</h1>
+      <p class="lead">Sekolah menengah kejuruan swasta yang menyiapkan lulusan <strong>siap kerja</strong> melalui
+        praktik langsung dan kemitraan industri.</p>
+      <div class="aksi">
+        <a class="btn" href="jurusan.html">Lihat Jurusan</a>
+        <a class="btn outline" href="kontak.html">Hubungi Kami</a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">Scroll &darr;</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>SIAP KERJA &#10022; BERKARAKTER &#10022; TEACHING FACTORY &#10022; TITL &#10022; TKR &#10022; TO
+        &#10022; </span>
+      <span>SIAP KERJA &#10022; BERKARAKTER &#10022; TEACHING FACTORY &#10022; TITL &#10022; TKR &#10022; TO
+        &#10022; </span>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <section class="statistik" aria-label="Fakta singkat">
+      <div><b data-count="31" data-suffix="+">31+</b>Tahun mengabdi (sejak 1995)</div>
+      <div><b data-count="7">7</b>Program keahlian utama</div>
+      <div><b data-count="80" data-suffix="%+">80%+</b>Lulusan langsung bekerja</div>
+      <div><b>TeFa</b>Teaching Factory</div>
+    </section>
+
+    <section style="margin-top:2.5rem">
+      <h2>Berita Terbaru</h2>
+      <div class="grid dua">
+
+        <article>
+          <figure>
+            <img src="img/berita-mavec.png" alt="Siswa berlatih di bengkel teaching factory" width="800" height="500">
+            <figcaption>Kegiatan praktik di bengkel sekolah</figcaption>
+          </figure>
+          <h3>BANGGA! SMK BRANTAS KARANGKATES Sabet Juara Umum Kompetisi MAVEC 2026!</h3>
+          <p class="meta">Diterbitkan: <time datetime="2026-02-12">12 Februari 2026</time></p>
+          <p><b>Malang </b>- SMK Brantas Karangkates berhasil meraih Piala Bergilir Juara Umum dalam ajang <b>MAVEC
+              <em>(Malang Vocational English Competition)</em> </b>2026 yang digelar di SMKS Muhammadiyah 1 Kepanjen pada Sabtu, 25
+            Januari
+            2026.
+
+            Kemenangan ini diraih setelah persaingan yang sangat ketat. SMK Brantas Karangkates sempat tertinggal dari
+            SMKN 1 Turen yang memimpin perolehan poin. Namun, berkat performa para siswa di berbagai kategori lomba, SMK
+            Brantas Karangkates berhasil melakukan comeback dan merebut gelar juara umum dengan selisih tipis hanya 1
+            poin.</p>
+          <a href="jurusan.html">Baca selengkapnya &raquo;</a>
+        </article>
+
+        <article>
+          <figure>
+            <img src="img/berita-tryout.png" alt="Gedung utama SMK Brantas Karangkates" width="800" height="500">
+            <figcaption>Gedung SMK Brantas Karangkates</figcaption>
+          </figure>
+          <h3>Double Winner: SMK Brantas Karangkates Catatkan Nama di Dua Posisi Teratas Final Tryout SNBT Malang Raya
+          </h3>
+          <p class="meta">Diterbitkan: <time datetime="2026-11-12">12 November 2026</time></p>
+          <p><b>Malang</b> - SMK Brantas Karangkates kembali mengukir <b><em>prestasi</em></b> membanggakan dalam ajang <b>Final <em>Tryout SNBT</em> 2026</b>
+            yang diselenggarakan oleh Jawa Pos Radar Malang. Dua siswa terbaiknya berhasil menembus 10 besar dari
+            ratusan peserta SMK se-Malang Raya dan dijadwalkan menerima penghargaan langsung di Politeknik Negeri
+            Malang.
+
+            <b>Ahmad Ma'sum</b> sukses meraih peringkat Terbaik 1, mengungguli peserta lainnya dalam kompetisi akademik
+            tersebut. Sementara itu, <b>Galuh Saputra</b> turut menyumbangkan <b><em>prestasi</em></b> dengan meraih posisi Terbaik 4.
+
+            Tryout SNBT 2026 diawali dengan babak penyisihan pada 23 Januari 2026 dan dilanjutkan dengan babak final
+            pada 7 Februari 2026 yang mempertemukan peserta-peserta terbaik dilakukan secara daring. Ajang ini menjadi
+            salah satu upaya untuk mengukur kesiapan siswa dalam menghadapi Seleksi Nasional Berdasarkan Tes (SNBT).
+
+            Pihak sekolah menyampaikan rasa bangga atas capaian tersebut. <b><em>Prestasi </em></b>ini menjadi bukti bahwa siswa SMK
+            mampu bersaing secara akademik serta memiliki kesiapan dalam menghadapi seleksi masuk perguruan tinggi
+            negeri.
+
+            Penyerahan penghargaan akan dilaksanakan pada Rabu, 11 Februari 2026 di Aula Gedung Teknik Sipil Lantai 8
+            Politeknik Negeri Malang.
+
+            Manajemen Jawa Pos Radar Malang juga memberikan apresiasi kepada seluruh peserta atas semangat dan
+            partisipasinya dalam kegiatan ini. Diharapkan, pengalaman mengikuti <b><em>tryout</em></b> dapat meningkatkan kepercayaan
+            diri serta kesiapan siswa dalam menghadapi SNBT yang sesungguhnya.</p>
+          <a href="profil.html">Baca selengkapnya &raquo;</a>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid tiga">
+        <section>
+          <h3>SMK Brantas Karangkates</h3>
+          <address>Jl. Lolaras No. 14, Karangkates,<br>Sumberpucung, Kabupaten Malang,<br>Jawa Timur</address>
+        </section>
+        <section>
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="jurusan.html">Jurusan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Tentang Website</h3>
+          <p>Proyek akhir praktikum HTML, Kelas X PPLG &mdash; Pemrograman Web.</p>
+        </section>
+      </div>
+      <small>&copy; <span id="tahun">2026</span> SMK Brantas Karangkates. Dibuat untuk keperluan pembelajaran.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
